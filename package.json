@@ -1,0 +1,15 @@
+{
+  "name": "avefold-profile-card",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive single-file profile card for the AveFold software engineer practical assignment.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "previews": "node scripts/capture-previews.cjs"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1"
+  }
+}
